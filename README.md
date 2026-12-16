@@ -79,6 +79,7 @@ Expense added successfully!
 - Store expense records permanently using a database.
 - Provide downloadable expense reports.
 - Add more visualization options for better analysis.
+  ## OUTPUT
 <img width="431" height="552" alt="image" src="https://github.com/user-attachments/assets/bb4cf1cc-dd82-45bc-81b2-29611d308c1f" />
 <img width="417" height="502" alt="image" src="https://github.com/user-attachments/assets/d526c1dd-823c-4fd0-9c39-088a8195b0dd" />
 <img width="426" height="555" alt="image" src="https://github.com/user-attachments/assets/65b67fd9-e954-442f-8dbe-52b880618d2b" />
